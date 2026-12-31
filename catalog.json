@@ -1,0 +1,767 @@
+{
+  "brand": "SPLAT MODEL",
+  "season": "THU ĐÔNG · BỘ SƯU TẬP SỐ",
+  "looks": [
+    {
+      "id": "look-01-champagne-3d",
+      "number": "01",
+      "title": "Sương vàng",
+      "titleEn": "Lụa và voan",
+      "subtitle": "Đầm hai dây màu sâm panh · Khăn choàng thêu tay",
+      "collection": "Thu đông",
+      "collectionZh": "Dạ hội",
+      "mode": "full-3d",
+      "modelUrl": "models/look-01-champagne-3d.spz",
+      "posterUrl": "posters/look-01-champagne-3d.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -42,
+        78
+      ],
+      "defaultView": {
+        "yaw": -0.22,
+        "pitch": 6,
+        "distance": 3.85,
+        "target": [
+          0,
+          0.04,
+          0
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn cảnh",
+          "labelZh": "Toàn cảnh",
+          "yaw": -0.22,
+          "pitch": 6,
+          "distance": 3.85,
+          "target": [
+            0,
+            0.04,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": -18,
+          "pitch": 8,
+          "distance": 1.75,
+          "target": [
+            0.02,
+            0.48,
+            -0.04
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 89.12,
+          "pitch": 5.6,
+          "distance": 3.6,
+          "target": [
+            0,
+            0.04,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-03-emerald-velvet-3d",
+      "number": "02",
+      "title": "Ngọc lục bảo",
+      "titleEn": "Nhung thêu chỉ vàng",
+      "subtitle": "Đầm nhung xanh thẫm · Viền ren trắng ngà",
+      "collection": "Thu đông",
+      "collectionZh": "Cao cấp",
+      "mode": "full-3d",
+      "modelUrl": "models/look-03-emerald-velvet-3d.spz",
+      "posterUrl": "posters/look-03-emerald-velvet-3d.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -42,
+        78
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 4,
+        "distance": 3.95,
+        "target": [
+          0,
+          0.03,
+          0
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn cảnh",
+          "labelZh": "Toàn cảnh",
+          "yaw": 0,
+          "pitch": 4,
+          "distance": 3.95,
+          "target": [
+            0,
+            0.03,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 0,
+          "pitch": 6,
+          "distance": 1.7,
+          "target": [
+            0,
+            0.44,
+            0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 180,
+          "pitch": 6,
+          "distance": 3.95,
+          "target": [
+            0,
+            0.03,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-03-champagne-qipao-3d",
+      "number": "03",
+      "title": "Nắng mai",
+      "titleEn": "Sườn xám lụa",
+      "subtitle": "Lụa sa tanh màu sâm panh · Hoa thêu nổi trên eo xếp nếp",
+      "collection": "Thu đông",
+      "collectionZh": "Sườn xám",
+      "mode": "full-3d",
+      "modelUrl": "models/look-03-champagne-qipao-3d.spz",
+      "posterUrl": "posters/look-03-champagne-qipao-3d.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -42,
+        78
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 4,
+        "distance": 3.85,
+        "target": [
+          0.08,
+          0.02,
+          0
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn cảnh",
+          "labelZh": "Toàn cảnh",
+          "yaw": 0,
+          "pitch": 4,
+          "distance": 3.85,
+          "target": [
+            0.08,
+            0.02,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 0.24,
+          "pitch": -6.8,
+          "distance": 1.87,
+          "target": [
+            0.062,
+            0.44,
+            0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 180,
+          "pitch": 6,
+          "distance": 3.85,
+          "target": [
+            0.08,
+            0.02,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-05-ivory-elf-3d",
+      "number": "04",
+      "title": "Tiên nữ",
+      "titleEn": "Trắng ngà và đen",
+      "subtitle": "Váy ngắn thêu vàng · Nơ nhung đen và hoa tai tiên",
+      "collection": "Thu đông",
+      "collectionZh": "Cao cấp",
+      "mode": "full-3d",
+      "modelUrl": "models/look-05-ivory-elf-3d.spz",
+      "posterUrl": "posters/look-05-ivory-elf-3d.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -42,
+        78
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 8,
+        "distance": 3.88,
+        "target": [
+          0.014,
+          0.018,
+          0.001
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn cảnh",
+          "labelZh": "Toàn cảnh",
+          "yaw": 0,
+          "pitch": 8,
+          "distance": 3.88,
+          "target": [
+            0.014,
+            0.018,
+            0.001
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 25.2,
+          "pitch": -1,
+          "distance": 1.95,
+          "target": [
+            -0.003,
+            0.497,
+            0.003
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": -175.68,
+          "pitch": 3.2,
+          "distance": 4.2,
+          "target": [
+            0.025,
+            0.069,
+            -0.005
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-02-greyblue-3d",
+      "number": "05",
+      "title": "Lam khói",
+      "titleEn": "Đầm ôm eo",
+      "subtitle": "Thân áo đính ngọc trai · Cổ ren trắng ngà và tay phồng",
+      "collection": "Thu đông",
+      "collectionZh": "Cao cấp",
+      "mode": "full-3d",
+      "modelUrl": "models/look-02-greyblue-3d.spz",
+      "posterUrl": "posters/look-02-greyblue-3d.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -36,
+        76
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 2.8,
+        "target": [
+          0,
+          0.28,
+          0
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn thân",
+          "labelZh": "Toàn thân",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 3.9,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 0,
+          "pitch": 6,
+          "distance": 1.45,
+          "target": [
+            0.02,
+            0.54,
+            0.02
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 180,
+          "pitch": 6,
+          "distance": 2.8,
+          "target": [
+            0,
+            0.24,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-06-iceblue-gown-3d",
+      "number": "06",
+      "title": "Băng lam",
+      "titleEn": "Sa tanh xếp nếp",
+      "subtitle": "Đầm quây dài xanh băng · Nơ lớn sau lưng",
+      "collection": "Thu đông",
+      "collectionZh": "Dạ hội",
+      "mode": "full-3d",
+      "modelUrl": "models/look-06-iceblue-gown-3d.spz",
+      "posterUrl": "posters/look-06-iceblue-gown-3d.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -36,
+        76
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 3,
+        "target": [
+          -0.006,
+          0.305,
+          -0.001
+        ],
+        "fov": 26,
+        "shiftX": 0.005,
+        "shiftY": -0.119
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn thân",
+          "labelZh": "Toàn thân",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 3.9,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 0,
+          "pitch": 6,
+          "distance": 1.45,
+          "target": [
+            0,
+            0.54,
+            0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 160.56,
+          "pitch": 3.6,
+          "distance": 2.8,
+          "target": [
+            0,
+            0.24,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-07-celadon-qipao-3d",
+      "number": "07",
+      "title": "Men ngọc",
+      "titleEn": "Sườn xám dáng phồng",
+      "subtitle": "Lụa xanh nhạt · Khuy tết chéo và trâm ngọc",
+      "collection": "Thu đông",
+      "collectionZh": "Sườn xám",
+      "mode": "full-3d",
+      "modelUrl": "models/look-07-celadon-qipao-3d.spz",
+      "posterUrl": "posters/look-07-celadon-qipao-3d.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -36,
+        76
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 2.8,
+        "target": [
+          0,
+          0.28,
+          0
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn thân",
+          "labelZh": "Toàn thân",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 3.9,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 0,
+          "pitch": 6,
+          "distance": 1.45,
+          "target": [
+            0,
+            0.54,
+            0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 180,
+          "pitch": 6,
+          "distance": 2.8,
+          "target": [
+            0,
+            0.24,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-06-sleeve-qipao-3d",
+      "number": "08",
+      "title": "Tay áo bay",
+      "titleEn": "Sườn xám dệt vàng",
+      "subtitle": "Voan trắng ngà · Cổ đứng đính khuy tết",
+      "collection": "Thu đông",
+      "collectionZh": "Sườn xám",
+      "mode": "full-3d",
+      "modelUrl": "models/look-06-sleeve-qipao-3d.spz",
+      "posterUrl": "posters/look-06-sleeve-qipao-3d.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -36,
+        76
+      ],
+      "defaultView": {
+        "yaw": 13.44,
+        "pitch": 5.2,
+        "distance": 2.8,
+        "target": [
+          -0.01,
+          0.276,
+          0.003
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn thân",
+          "labelZh": "Toàn thân",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 3.9,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 36.96,
+          "pitch": 5.2,
+          "distance": 1.45,
+          "target": [
+            0,
+            0.54,
+            0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 180,
+          "pitch": 6,
+          "distance": 2.8,
+          "target": [
+            0,
+            0.24,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-04-greyblue-360",
+      "number": "09",
+      "title": "Lam khói",
+      "titleEn": "Góc nhìn 360°",
+      "subtitle": "Thân áo ngọc trai và chân váy voan · Chụp vòng ngang",
+      "collection": "Thu đông",
+      "collectionZh": "Cao cấp",
+      "mode": "orbit-360",
+      "modelUrl": "models/look-04-greyblue-360.spz",
+      "posterUrl": "posters/look-04-greyblue-360.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -4,
+        14
+      ],
+      "defaultView": {
+        "yaw": 0.23,
+        "pitch": 8,
+        "distance": 3.85,
+        "target": [
+          0,
+          0.02,
+          0
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn thân",
+          "labelZh": "Toàn thân",
+          "yaw": 0.23,
+          "pitch": 8,
+          "distance": 3.85,
+          "target": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 0.23,
+          "pitch": 8,
+          "distance": 1.75,
+          "target": [
+            0,
+            0.52,
+            0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 180,
+          "pitch": 8,
+          "distance": 3.7,
+          "target": [
+            0,
+            0.02,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-05-elf-qipao",
+      "number": "10",
+      "title": "Lụa ngọc",
+      "titleEn": "Sườn xám cách tân",
+      "subtitle": "Lụa dệt hoa · Cổ đứng bằng voan mỏng",
+      "collection": "Thu đông",
+      "collectionZh": "Sườn xám",
+      "mode": "orbit-360",
+      "modelUrl": "models/look-05-elf-qipao.spz",
+      "posterUrl": "posters/look-05-elf-qipao.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -4,
+        14
+      ],
+      "defaultView": {
+        "yaw": 7.11,
+        "pitch": 5.16,
+        "distance": 3.85,
+        "target": [
+          -0.04,
+          0.01,
+          0.01
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn thân",
+          "labelZh": "Toàn thân",
+          "yaw": 7.11,
+          "pitch": 5.16,
+          "distance": 3.85,
+          "target": [
+            -0.04,
+            0.01,
+            0.01
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 7.11,
+          "pitch": 5.16,
+          "distance": 1.75,
+          "target": [
+            -0.04,
+            0.5,
+            0.01
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 187,
+          "pitch": 5.16,
+          "distance": 3.75,
+          "target": [
+            -0.04,
+            0.01,
+            0.01
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look-07-emerald-qipao",
+      "number": "11",
+      "title": "Gấm xanh",
+      "titleEn": "Chỉ vàng",
+      "subtitle": "Gấm lục bảo ôm dáng · Khuy tết cổ điển",
+      "collection": "Thu đông",
+      "collectionZh": "Sườn xám",
+      "mode": "orbit-360",
+      "modelUrl": "models/look-07-emerald-qipao.spz",
+      "posterUrl": "posters/look-07-emerald-qipao.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -4,
+        14
+      ],
+      "defaultView": {
+        "yaw": 5.57,
+        "pitch": 4.2,
+        "distance": 4.02,
+        "target": [
+          -0.03,
+          -0.01,
+          -0.02
+        ],
+        "fov": 26
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Toàn thân",
+          "labelZh": "Toàn thân",
+          "yaw": 5.57,
+          "pitch": 4.2,
+          "distance": 4.02,
+          "target": [
+            -0.03,
+            -0.01,
+            -0.02
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Cận mặt",
+          "labelZh": "Cận mặt",
+          "yaw": 5.57,
+          "pitch": 4.2,
+          "distance": 1.8,
+          "target": [
+            -0.03,
+            0.48,
+            -0.02
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Mặt sau",
+          "labelZh": "Mặt sau",
+          "yaw": 185.57,
+          "pitch": 4.2,
+          "distance": 3.9,
+          "target": [
+            -0.03,
+            -0.01,
+            -0.02
+          ]
+        }
+      ]
+    }
+  ]
+}
