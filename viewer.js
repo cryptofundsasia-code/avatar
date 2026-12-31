@@ -17787,7 +17787,7 @@ fn readSHData(sh: ptr<function, array<half3, SH_COEFFS>>, scale: ptr<function, f
       if (!J) return;
       const Y = B.current,
         [K, F] = G.current.pitchLimits;
-      if (G.current.photo) Y.yaw = Math.max(-38, Math.min(38, Y.yaw));
+
       Y.pitch = Math.max(K, Math.min(F, Y.pitch));
       const Z = (Y.yaw * Math.PI) / 180,
         ee = (Y.pitch * Math.PI) / 180,
@@ -18166,7 +18166,7 @@ fn readSHData(sh: ptr<function, array<half3, SH_COEFFS>>, scale: ptr<function, f
               Me === "none" &&
               De.size === 0 &&
               ((B.current.yaw += G.current.photo
-                ? Ae * 12 * Math.cos(performance.now() / 1800)
+                ? Ae * 18
                 : Ae * 7.5),
               X());
           P.current > 0 && ((P.current -= 1), (K.renderNextFrame = !0));
@@ -18601,27 +18601,6 @@ function yoe() {
                       }),
                     ],
                   }),
-                  _e.jsx("span", { className: "header-divider" }),
-                  _e.jsxs("a", {
-                    className: "header-x-link",
-                    href: "https://x.com/aipixz",
-                    target: "_blank",
-                    rel: "noopener noreferrer",
-                    "aria-label": "@aipixz trên X",
-                    children: [
-                      _e.jsx("svg", {
-                        width: "10",
-                        height: "10",
-                        viewBox: "0 0 24 24",
-                        fill: "currentColor",
-                        "aria-hidden": "true",
-                        children: _e.jsx("path", {
-                          d: "M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z",
-                        }),
-                      }),
-                      _e.jsx("span", { children: "@aipixz" }),
-                    ],
-                  }),
                 ],
               }),
               _e.jsxs("div", {
@@ -18635,7 +18614,7 @@ function yoe() {
                   _e.jsxs("span", {
                     className: `mode-pill ${W.mode === "full-3d" ? "is-full3d" : ""}`,
                     title: W.photo
-                      ? "Ảnh nổi mô phỏng"
+                      ? "Mô hình mô phỏng xoay 360°"
                       : W.mode === "full-3d"
                         ? "Xoay 360° và thay đổi góc nhìn"
                         : "Xoay ngang 360° với góc nghiêng giới hạn",
@@ -18645,7 +18624,7 @@ function yoe() {
                         : _e.jsx(GU, { size: 12 }),
                       _e.jsx("span", {
                         children: W.photo
-                          ? "ẢNH NỔI"
+                          ? "ẢNH 360°"
                           : W.mode === "full-3d"
                             ? "3D TOÀN GÓC"
                             : "XOAY 360°",
@@ -18839,6 +18818,11 @@ function yoe() {
               _e.jsxs("div", {
                 className: "look-caption",
                 children: [
+                  W.photo && _e.jsx("button", {
+                    className: "rear",
+                    onClick: () => document.getElementById("rear").click(),
+                    children: W.hasRear ? "Đổi ảnh mặt sau" : "＋ Thêm ảnh mặt sau"
+                  }),
                   _e.jsxs("div", {
                     className: "caption-meta",
                     children: [
@@ -19005,7 +18989,7 @@ function yoe() {
                                 _e.jsx("span", {
                                   className: "card-badge",
                                   children: $.photo
-                                    ? "ẢNH NỔI"
+                                    ? "ẢNH 360°"
                                     : $.mode === "full-3d"
                                       ? "3D TOÀN GÓC"
                                       : "360°",
